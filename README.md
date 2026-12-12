@@ -9,6 +9,12 @@ Package license: BSD-2-Clause
 
 Summary: A Django REST framework API adapter for the JSON:API spec.
 
+Development: https://github.com/django-json-api/django-rest-framework-json-api
+
+Documentation: https://django-rest-framework-json-api.readthedocs.org/
+
+A Django REST framework API adapter for the JSON:API spec.
+
 Current build status
 ====================
 
