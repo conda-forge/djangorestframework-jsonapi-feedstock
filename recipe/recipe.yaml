@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "9.0.0"
+  version: "9.0.1"
 
 package:
   name: djangorestframework-jsonapi
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/djangorestframework-jsonapi/djangorestframework_jsonapi-${{ version }}.tar.gz
-  sha256: b0e0d2b31ad07cefae6475a267be82de48a563d26678c5c9da0b97221641c8ba
+  sha256: aa585fe3f6e70a954874942182dd6ff002952d66bcb19893d96d4447bf8a3da2
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
@@ -23,12 +23,10 @@ requirements:
     - pip
     - setuptools
   run:
-    - django-filter
     - python >=${{ python_min }}
     - inflection >=0.5.0
     - djangorestframework >=3.17
     - django >=5.2
-
 tests:
   - python:
       imports:
